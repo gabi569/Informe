@@ -1,0 +1,19 @@
+¿De que trata el proyecto?
+
+Este proyecto trata sobre el juego de simon dice el cual se debe seguir un patron de colores usando los sensores touch y leds RGB añadiendo nuevos modos de juego
+como:
+.Contra reloj
+.Secuencia inversiva
+.Secuencia doble
+Esto se hizo gracias a un sistema de menu que se añadio al juego para seleccionar el nivel usando un encoder rotativo
+
+¿Que materiales se usaron en el proyecto?
+Los materiales que usamos en este proyecto fueron:
+.Sensor touch
+.Buzzer
+.Leds RGB
+.Encoder rotativo
+.Pantalla lcd 16x2
+
+el diseño de Simon dice es un ciruclo plano 20x20 cm divido en seis partes de distintos colores (Rojo, Cian, Rosa, Amarillo, Azul y Verde). EN el centro se encuentra la pantalla
+LCD y el Encoder rotativo para mostrar el menu y seleccionar la modalidad del juego y tambien tiene musica de ambientación.
